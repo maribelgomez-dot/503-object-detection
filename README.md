@@ -28,7 +28,7 @@ All three are pretrained on **COCO** (80 everyday object classes), so their outp
 - **Mistakes:** YOLO11m called a running dog a **sheep** (0.87). The ImageNet classifier labelled the same dog a *Bedlington terrier* (0.80), a breed known for looking like a lamb. All three detectors called the balloons in `playing.jpg` "sports balls" because COCO has no balloon class.
 - **Old vs new face/person detection:** the Haar face detector matched the deep learning models only on a front-facing group photo (5 vs 5). It found 0 faces in the Padres crowd where RT-DETR-L found 19 people.
 
-![Model comparison](results/model_comparison.png)
+![Model comparison](model_comparison.png)
 
 All per-image tables (time, objects, labels, mean/max confidence for every model × image) and the Part A(ii) feature table are printed in the notebook.
 
@@ -37,7 +37,7 @@ All per-image tables (time, objects, labels, mean/max confidence for every model
 ```
 ├── object_detection_comparison.ipynb   # all code, comments, and printed outputs
 ├── requirements.txt                    # Python packages
-├── results/model_comparison.png        # speed / count / confidence charts
+├── model_comparison.png.               # speed / count / confidence charts
 └── README.md
 ```
 
