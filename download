@@ -1,0 +1,6 @@
+images/
+outputs/
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+haarcascade_frontalface_default.xml
